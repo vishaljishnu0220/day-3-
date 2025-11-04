@@ -1,37 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CROSSOVER CALCULATOR</title>
-    <link rel="stylesheet" href="index.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CROSSOVER CALCULATOR</title>
+  <style>
+    body {
+      text-align: center;
+      background-color: #e3c5c5;
+      color: white;
+     
+    }
+    h1 {
+      color: rgba(45, 23, 23, 0.74);
+    }
+    #display {
+      width: 365px;
+      height:50px;
+      font-size: 30px;
+      margin-bottom: 10px;
+      text-align: right;
+      background-color: rgb(104, 101, 97);
+      color: white;
+      
+      padding-right: 10px;
+    }
+    .button {
+      width: 85px;
+      height: 50px;
+      margin: 5px;
+      font-size: 20px;
+      background-color:white;
+      color: black;
+      cursor: pointer;
+    }
+    
+    .op {
+      background-color: red;
+    }
+  </style>
 </head>
 <body>
-    <h1 style="color: red;">CALCULATOR</h1>
-    <form name="clc">
-        
-        <input type="text" name="DISPLAY" id="display" style="width: 365px; height: 50px; background-color: rgb(104, 101, 97);" ><br>
-        
-        
-        <input class="button" type="button" value="1" onclick="clc.display.value += '1'">
-        <input class="button" type="button" value="2" onclick="clc.display.value += '2'">
-        <input class="button" type="button" value="3" onclick="clc.display.value += '3'">
-        <input class="button" type="button" value="+" style="background-color: rgb(255, 0, 0);" onclick="clc.display.value += '+'"><br>
+  <h1>CALCULATOR</h1>
+  <form name="clc">
+    <input type="text" name="display" id="display" readonly><br>
 
-        <input class="button" type="button" value="4" onclick="clc.display.value += '4'">
-        <input class="button" type="button" value="5" onclick="clc.display.value += '5'">
-        <input class="button" type="button" value="6" onclick="clc.display.value += '6'">
-        <input class="button" type="button" value="-" style="background-color: rgb(255, 0, 0);" onclick="clc.display.value += '-'"><br>
+    <input class="button" type="button" value="1" onclick="clc.display.value += '1'">
+    <input class="button" type="button" value="2" onclick="clc.display.value += '2'">
+    <input class="button" type="button" value="3" onclick="clc.display.value += '3'">
+    <input class="button op" type="button" value="+" onclick="clc.display.value += '+'"><br>
 
-        <input class="button" type="button" value="7" onclick="clc.display.value += '7'">
-        <input class="button" type="button" value="8" onclick="clc.display.value += '8'">
-        <input class="button" type="button" value="9" onclick="clc.display.value += '9'">
-        <input class="button" type="button" value="*" style="background-color: rgb(255, 0, 0);" onclick="clc.display.value += '*'"><br>
+    <input class="button" type="button" value="4" onclick="clc.display.value += '4'">
+    <input class="button" type="button" value="5" onclick="clc.display.value += '5'">
+    <input class="button" type="button" value="6" onclick="clc.display.value += '6'">
+    <input class="button op" type="button" value="-" onclick="clc.display.value += '-'"><br>
 
-        <input class="button" type="button" value="/" style="background-color: rgb(255, 0, 0);" onclick="clc.display.value += '/'">
-        <input class="button" type="button" value="0" onclick="clc.display.value += '0'">
-        <input class="button" type="button" value="C" style="background-color: rgb(255, 0, 0);" onclick="clc.display.value = ''">
-        <input class="button" type="button" value="=" style="background-color: rgb(255, 0, 0);" onclick="clc.display.value = eval(clc.display.value)"><br>
-    </form>
+    <input class="button" type="button" value="7" onclick="clc.display.value += '7'">
+    <input class="button" type="button" value="8" onclick="clc.display.value += '8'">
+    <input class="button" type="button" value="9" onclick="clc.display.value += '9'">
+    <input class="button op" type="button" value="*" onclick="clc.display.value += '*'"><br>
+
+    <input class="button op" type="button" value="/" onclick="clc.display.value += '/'">
+    <input class="button" type="button" value="0" onclick="clc.display.value += '0'">
+    <input class="button op" type="button" value="C" onclick="clc.display.value = ''">
+    <input class="button op" type="button" value="=" onclick="clc.display.value = eval(clc.display.value)"><br>
+  </form>
 </body>
 </html>
